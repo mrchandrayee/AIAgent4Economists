@@ -1,0 +1,31 @@
+# Core dependencies
+openai>=1.0.0
+langchain>=0.1.0
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+matplotlib>=3.7.0
+plotly>=5.15.0
+seaborn>=0.12.0
+
+# Data processing
+xlrd>=2.0.0
+xlsxwriter>=3.1.0
+
+# Web interface (optional for future)
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# File handling and utilities
+pathlib2>=2.3.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Reporting
+reportlab>=4.0.0
+jinja2>=3.1.0
